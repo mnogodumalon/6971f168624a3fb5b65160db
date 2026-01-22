@@ -1,0 +1,143 @@
+{
+  "appgroup_id": "6971f168624a3fb5b65160db",
+  "appgroup_name": "3D-Druck Labor Inventarverwaltung",
+  "apps": {
+    "filament_inventar": {
+      "app_id": "6971f1524da9758b2e862833",
+      "name": "Filament-Inventar",
+      "controls": {
+        "farbe": {
+          "identifier": "farbe",
+          "label": "Farbe",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "anzahl_spulen": {
+          "identifier": "anzahl_spulen",
+          "label": "Anzahl verf\u00fcgbarer Spulen",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`).",
+          "precision": null
+        },
+        "notizen": {
+          "identifier": "notizen",
+          "label": "Notizen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        },
+        "hersteller": {
+          "identifier": "hersteller",
+          "label": "Hersteller",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "material": {
+          "identifier": "material",
+          "label": "Material",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        }
+      }
+    },
+    "filament_verwendung": {
+      "app_id": "6971f1586da1ff1ab7ed193b",
+      "name": "Filament Verwendung",
+      "controls": {
+        "filament_referenz": {
+          "identifier": "filament_referenz",
+          "label": "Ausgeliehenes Filament",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6971f1524da9758b2e862833"
+        },
+        "ausleihende_person": {
+          "identifier": "ausleihende_person",
+          "label": "Ausleihende Person",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "ausleihdatum": {
+          "identifier": "ausleihdatum",
+          "label": "Ausleihdatum",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute",
+          "description": "A specific moment in time consisting of year, month, day, hour and minute. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>T<HH>:<MM>` or `null`.\n\nFor example: `1879-03-14T11:30`."
+        },
+        "rueckgabedatum": {
+          "identifier": "rueckgabedatum",
+          "label": "R\u00fcckgabedatum",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute",
+          "description": "A specific moment in time consisting of year, month, day, hour and minute. (Or `null`/`None`)\n\nThe field value will be a string in the format `<YYYY>-<MM>-<DD>T<HH>:<MM>` or `null`.\n\nFor example: `1879-03-14T11:30`."
+        },
+        "status": {
+          "identifier": "status",
+          "label": "Status",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`).\n\nThe available options are defined in the `lookup_data` attribute of this control's LivingApp.\n\nThe field value will be the key in this `lookup_data` attribute or `null`.",
+          "lookup_data": {
+            "ausgeliehen": "Ausgeliehen",
+            "zurueckgegeben": "Zur\u00fcckgegeben",
+            "leer": "Leer (entsorgt)"
+          }
+        },
+        "bemerkungen": {
+          "identifier": "bemerkungen",
+          "label": "Bemerkungen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`)."
+        }
+      }
+    },
+    "spule_auschecken": {
+      "app_id": "6971f159752c42450f36e8c5",
+      "name": "Spule Auschecken",
+      "controls": {
+        "filament_auswahl": {
+          "identifier": "filament_auswahl",
+          "label": "Filament",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to another LivingApp record from a target lookup app (or `null`).\n\nThe field value will be a valid record URL in the form `https://<hostname>/rest/apps/<app-id>/records/<record-id>` or `null`.",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6971f1524da9758b2e862833"
+        },
+        "name_ausleiher": {
+          "identifier": "name_ausleiher",
+          "label": "Dein Name",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Filament-Inventar",
+      "Filament Verwendung",
+      "Spule Auschecken"
+    ]
+  }
+}
